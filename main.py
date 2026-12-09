@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "My wife said the Wi-Fi password was our anniversary date, which made logging in very stressful for me."
+ENTRY = "She said the Wi-Fi password was our anniversary — no login screen has ever exposed a marriage that fast."
 
 
 def main():
